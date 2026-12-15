@@ -1,0 +1,18 @@
+[package]
+name = "ara907"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 907 Visão Computacional — processamento clássico de imagens PGM/PPM, local, sem crates externas e sem ML"
+license = "MIT"
+
+[lib]
+name = "ara907"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara907"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
